@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>MID-Lab02 - Elijah Crisostomo</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style type="text/css">
+            body {
+                background-color: rgb(167, 167, 167);
+                font-family: Arial, sans-serif;
+            }
+            table, th, td {
+                border-collapse: collapse;
+                margin: auto;
+                background-color: white;
+                border-radius: 1%;                
+            }
+            th, td {
+                padding: 10px;
+            }
+            th {
+                text-align: left;
+            }
+            h1 {
+                text-align: center;
+            }
+            input[type=text] {
+                width: 800px;
+                padding: 5px 10px;
+                margin: 8px 0;
+                box-sizing: border-box;
+                border: 2px solid gray;
+                border-radius: 4px;
+                background-color: rgb(190, 190, 190);
+                letter-spacing: 2px;
+            }
+            button {
+                background-color: lightgreen;
+                border: none;
+                color: black;
+                padding: 10px 20px;
+                text-align: center;
+                display: inline-block;
+                font-size: 16px;
+                cursor: pointer;
+                border-radius: 12px;
+                font-weight: bold;
+                margin: auto;
+            }
+        </style>
+    </head>
+
+<body>
+    <table >
+        <tr>
+            <td>
+                <h1>HUMCOM QUIZ 1</h1>
+                <h2 style="text-align:center; margin-bottom: 20px; margin-top: -30px; font-size: 15px">HUMAN COMPUTER INTERACTION 1<br>MID-Lab02</h2>
+                <form>
+                    <label for="fname">Student Name:</label><br>
+                    <input type="text" id="fname" name="fname" placeholder="Enter your name"><br>
+                    <label for="section">Section:</label><br>
+                    <input type="text" id="section" name="section" placeholder="Enter your section"><br>
+                </form>
+                <p><b>Instructions:</b> Answer the questionnaire below, for the textboxes, use <b>BOLD</b> text to answer, good luck.</p>
+                <form>
+                    <p><b>I. Write your answer in the textbox.</b></p>
+                    <!-- ANSWER ONLY -->
+                    <label for="doctype-input">1. What is the correct format to write "doctype" in your code block?</label><br>
+                    <input type="text" id="doctype-input" name="doctype" placeholder="Enter your answer" value=""><br>
+                    <label for="bold-input">2. What is the tag to <b>thicken</b> a text?</label><br>
+                    <input type="text" id="bold-input" name="bold" placeholder="Enter your answer" value=""><br>
+                    <label for="italic-input">3. What is the tag to <i>skew</i> your text?</label><br>
+                    <input type="text" id="italic-input" name="italic" placeholder="Enter your answer"value=""><br>
+                    <label for="underline-input">4. What is the tag to <u>underline</u> your text?</label><br>
+                    <input type="text" id="underline-input" name="underline" placeholder="Enter your answer"value=""><br>
+                    <br>
+
+                    <p><b>II. Select one of the choices for your answer.</b></p>
+                    <!-- MULTIPLE CHOICES -->
+                    <label for="font_size">5. What is the right format to change the size of your text in css?</label><br>
+                    <input type="radio" id="fontsize" name="font_size" value="FONTSIZE">
+                    <label for="fontsize">font-size</label><br>
+                    <input type="radio" id="textsize" name="font_size" value="TEXTSIZE">
+                    <label for="textsize">text-size</label><br>
+                    <input type="radio" id="size" name="font_size" value="SIZE">
+                    <label for="size">size</label><br>
+                    <br>
+
+                    <label for="border">6. What is the right format to add a border to your table?</label><br>
+                    <input type="radio" id="border" name="border" value="BORDER">
+                    <label for="border">border</label><br>
+                    <input type="radio" id="tborder" name="border" value="TBORDER">
+                    <label for="tborder">tborder</label><br>
+                    <input type="radio" id="table-border" name="border" value="TABLEBORDER">
+                    <label for="table-border">table-border</label><br>
+                    <br>
+
+                    <label for="linkreference">7. What is the right attribute to add a link reference to your text?</label><br>
+                    <input type="radio" id="href" name="linkreference" value="HREF">
+                    <label for="href">href</label><br>
+                    <input type="radio" id="link" name="linkreference" value="LINK">
+                    <label for="link">link</label><br>
+                    <input type="radio" id="hlink" name="linkreference" value="TABLEBORDER">
+                    <label for="hlink">hlink</label><br>
+                    <br>
+
+                    <p><b>III. Select one or more of the choices for your answer.</b></p>
+                    <label for="taglist">8. Select what belongs under the tag category:</label><br>
+                    <input type="checkbox" id="audio" name="taglist" value="AUDIO">
+                    <label for="audio">&lt;audio&gt;</label><br>
+                    <input type="checkbox" id="source" name="taglist" value="SOURCE">
+                    <label for="audio">&lt;source&gt;</label><br>
+                    <input type="checkbox" id="strong" name="taglist" value="STRONG">
+                    <label for="strong">&lt;strong&gt;</label><br>
+                    <input type="checkbox" id="deselect" name="taglist" value="DESELECT">
+                    <label for="deselect">&lt;deselect&gt;</label><br>
+                    <input type="checkbox" id="select" name="taglist" value="SELECT">
+                    <label for="select">&lt;select&gt;</label><br>
+                    <br>
+
+                    <label for="cascade">9. Select what belongs under the cascade category:</label><br>
+                    <input type="checkbox" id="top" name="cascade" value="TOP">
+                    <label for="top">top</label><br>
+                    <input type="checkbox" id="bottom" name="cascade" value="BOTTOM">
+                    <label for="bottom">bottom</label><br>
+                    <input type="checkbox" id="left" name="cascade" value="LEFT">
+                    <label for="left">left</label><br>
+                    <input type="checkbox" id="right" name="cascade" value="RIGHT">
+                    <label for="right">right</label><br>
+                    <input type="checkbox" id="center" name="cascade" value="CENTER">
+                    <label for="center">center</label><br>
+                    <br>
+
+                    <label for="body">10. Common code-block you see on the &lt;body&gt;:</label><br>
+                    <input type="checkbox" id="paragraph" name="body" value="PARAGRAPH">
+                    <label for="paragraph">&lt;p&gt;</label><br>
+                    <input type="checkbox" id="div" name="body" value="DIV">
+                    <label for="div">&lt;div&gt;</label><br>
+                    <input type="checkbox" id="header2" name="body" value="HEADER2">
+                    <label for="header2">&lt;h2&gt;</label><br>
+                    <input type="checkbox" id="title" name="body" value="TITLE">
+                    <label for="title">&lt;title&gt;</label><br>
+                    <br>
+                    <a href="finished.html">
+                    <button type="button">SUBMIT ANSWER</button>
+                    </a>
+                </form>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+
